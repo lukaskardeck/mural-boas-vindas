@@ -1,0 +1,162 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%);
+    min-height: 100vh;
+    padding: 40px 20px;
+}
+
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+header {
+    text-align: center;
+    color: white;
+    margin-bottom: 40px;
+}
+
+header h1 {
+    font-size: 2.5em;
+    margin-bottom: 10px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+header p {
+    font-size: 1.1em;
+    opacity: 0.95;
+}
+
+.instructions {
+    background: white;
+    border-radius: 15px;
+    padding: 30px;
+    margin-bottom: 30px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.instructions h2 {
+    color: #8b5cf6;
+    margin-bottom: 15px;
+    font-size: 1.5em;
+}
+
+.instructions p {
+    line-height: 1.8;
+    color: #555;
+    margin-bottom: 15px;
+}
+
+.instructions code {
+    background: #f4f4f4;
+    padding: 3px 8px;
+    border-radius: 4px;
+    font-family: 'Courier New', monospace;
+    color: #d63384;
+    font-size: 0.95em;
+}
+
+.instructions ol {
+    margin-left: 25px;
+    line-height: 2;
+    color: #555;
+}
+
+.instructions strong {
+    color: #8b5cf6;
+}
+
+.mural {
+    background: white;
+    border-radius: 15px;
+    padding: 30px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    min-height: 200px;
+}
+
+.mural h2 {
+    color: #8b5cf6;
+    margin-bottom: 25px;
+    text-align: center;
+    font-size: 1.8em;
+}
+
+.mensagens {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.mensagem {
+    background: linear-gradient(135deg, #f8f9ff 0%, #f0f1ff 100%);
+    padding: 20px;
+    border-radius: 10px;
+    border-left: 4px solid #8b5cf6;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.mensagem:hover {
+    transform: translateX(5px);
+    box-shadow: 0 5px 15px rgba(139, 92, 246, 0.2);
+}
+
+.mensagem-autor {
+    font-weight: bold;
+    color: #8b5cf6;
+    font-size: 1.1em;
+    margin-bottom: 8px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.mensagem-texto {
+    color: #555;
+    line-height: 1.6;
+}
+
+.emoji {
+    font-size: 1.3em;
+}
+
+.exemplo-box {
+    background: #fff9e6;
+    border: 2px dashed #fbbf24;
+    border-radius: 10px;
+    padding: 20px;
+    margin: 20px 0;
+}
+
+.exemplo-box h3 {
+    color: #f59e0b;
+    margin-bottom: 10px;
+}
+
+.exemplo-box pre {
+    background: #f4f4f4;
+    padding: 15px;
+    border-radius: 5px;
+    overflow-x: auto;
+    margin: 10px 0;
+}
+
+footer {
+    text-align: center;
+    color: white;
+    margin-top: 40px;
+    padding: 20px;
+    opacity: 0.9;
+}
+
+.destaque {
+    background: #fef3c7;
+    padding: 2px 6px;
+    border-radius: 3px;
+    font-weight: 600;
+}
